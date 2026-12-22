@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/Maquinas-de-Costura-por-Dentro.html" }]
+}
